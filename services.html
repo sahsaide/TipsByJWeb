@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tips by J | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Tips by J</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" data-nav-toggle>☰</button>
+      <ul class="nav-links" data-nav-links>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Beautiful nails, made easy.</h1>
+        <p>
+          Tips by J is a modern nail studio focused on clean work, long-lasting sets,
+          and a calm experience. Browse services, check our gallery, and request a booking in minutes.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="booking.html">Request a Booking</a>
+          <a class="btn btn-ghost" href="services.html">View Services</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>Quick Info</h2>
+        <ul class="checklist">
+          <li>Same-day slots (when available)</li>
+          <li>Gel, acrylic, and nail art</li>
+          <li>Friendly, hygienic, and professional</li>
+        </ul>
+
+        <div class="divider"></div>
+
+        <!-- API (plain text, no JSON) -->
+        <h3>Daily Joke</h3>
+        <p class="muted" id="apiText">Loading from API…</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Featured services</h2>
+        <p>Popular options to get you started.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card card-hover">
+          <h3>Gel Manicure</h3>
+          <p>Glossy finish with long wear.</p>
+          <div class="meta">€25 · 45 min</div>
+        </article>
+        <article class="card card-hover">
+          <h3>Acrylic Full Set</h3>
+          <p>Strong, sculpted nails with shape options.</p>
+          <div class="meta">€45 · 90 min</div>
+        </article>
+        <article class="card card-hover">
+          <h3>Pedicure</h3>
+          <p>Clean-up, exfoliation, and polish.</p>
+          <div class="meta">€30 · 60 min</div>
+        </article>
+        <article class="card card-hover">
+          <h3>Nail Art Add-on</h3>
+          <p>Lines, gems, designs (varies by complexity).</p>
+          <div class="meta">from €5 · 10–30 min</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span data-year></span> Tips by J</span>
+      <span class="muted">Barcelona • Appointments by request</span>
+    </div>
+  </footer>
+</body>
+</html>

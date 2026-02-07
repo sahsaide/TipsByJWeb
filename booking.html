@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tips by J | Booking</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Tips by J</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" data-nav-toggle>☰</button>
+      <ul class="nav-links" data-nav-links>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a class="active" href="booking.html">Booking</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-head">
+        <h1>Booking Request</h1>
+        <p>Submit your request</p>
+      </div>
+
+      <div class="grid grid-2">
+        <form class="card form" id="bookingForm" novalidate>
+          <div class="field">
+            <label for="bName">Full name *</label>
+            <input id="bName" name="name" type="text" placeholder="e.g., Samara Hassane" required />
+            <small class="error" data-error-for="bName"></small>
+          </div>
+
+          <div class="field">
+            <label for="bContact">Phone or email *</label>
+            <input id="bContact" name="contact" type="text" placeholder="e.g., +34… or email" required />
+            <small class="error" data-error-for="bContact"></small>
+          </div>
+
+          <div class="field">
+            <label for="bService">Service *</label>
+            <select id="bService" name="service" required>
+              <option value="">Select a service</option>
+              <option>Gel Manicure</option>
+              <option>Gel Removal + New Set</option>
+              <option>Acrylic Full Set</option>
+              <option>Acrylic Refill</option>
+              <option>Pedicure</option>
+              <option>Nail Art Add-on</option>
+            </select>
+            <small class="error" data-error-for="bService"></small>
+          </div>
+
+          <div class="field">
+            <label for="bDate">Preferred date *</label>
+            <input id="bDate" name="date" type="date" required />
+            <small class="error" data-error-for="bDate"></small>
+          </div>
+
+          <div class="field">
+            <label for="bTime">Preferred time *</label>
+            <input id="bTime" name="time" type="time" required />
+            <small class="error" data-error-for="bTime"></small>
+          </div>
+
+          <div class="field">
+            <label for="bNotes">Notes (optional)</label>
+            <textarea id="bNotes" name="notes" rows="4" placeholder="Shape, length, inspo, allergies, etc."></textarea>
+          </div>
+
+          <button class="btn" type="submit">Save Booking Request</button>
+
+          <div class="success-message" id="bookingSuccess" role="status" aria-live="polite">
+            Booking request saved 
+          </div>
+        </form>
+
+        <aside class="card">
+          <h2>Your last booking request</h2>
+          <p class="muted">If you refresh, it should still appear (localStorage).</p>
+          <div id="lastBooking" class="last-box">No booking saved yet.</div>
+
+          <div class="divider"></div>
+
+          <h3>Booking tips</h3>
+          <ul class="checklist">
+            <li>Bring inspiration pictures for nail art.</li>
+            <li>Arrive 5 minutes early.</li>
+            <li>Complex designs may require extra time.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span data-year></span> Tips by J</span>
+      <span class="muted">Booking page</span>
+    </div>
+  </footer>
+</body>
+</html>
